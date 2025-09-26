@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Принципы DPPN | Децентрализованная Сеть Личного Потенциала</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: white;
+        }
+        
+        .header h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .header .subtitle {
+            font-size: 1.4rem;
+            opacity: 0.9;
+        }
+        
+        .principles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .principle-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 2rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+        
+        .principle-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+        
+        .principle-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+        
+        .principle-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: #5d5fef;
+            text-align: center;
+        }
+        
+        .principle-description {
+            color: #666;
+            margin-bottom: 1rem;
+        }
+        
+        .principle-features {
+            list-style: none;
+            margin-top: 1rem;
+        }
+        
+        .principle-features li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        
+        .principle-features li:before {
+            content: "✓";
+            color: #4CAF50;
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+        
+        .manifesto-section {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 3rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .manifesto-title {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 2rem;
+            color: #5d5fef;
+        }
+        
+        .manifesto-content {
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+        
+        .footer {
+            text-align: center;
+            color: white;
+            padding: 2rem;
+            opacity: 0.9;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .principles-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .container {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>DPPN</h1>
+            <div class="subtitle">Децентрализованная Сеть Личного Потенциала</div>
+            <div class="subtitle">Принципы системы нового поколения</div>
+        </header>
+
+        <section class="manifesto-section">
+            <h2 class="manifesto-title">Манифест DPPN</h2>
+            <div class="manifesto-content">
+                <p>Мы создаем альтернативу, основанную не на слежке, а на доверии; не на контроле, а на возможностях. DPPN — это новая социально-экономическая операционная система, где ценность создается человеком и возвращается к человеку — без посредников, цензуры и тотального учета.</p>
+                <p>Наш мир стоит на пороге фундаментального перехода от экономики долга к экономике потенциала, где главной ценностью становится реализованная человеческая возможность.</p>
+            </div>
+        </section>
+
+        <div class="principles-grid">
+            <div class="principle-card">
+                <div class="principle-icon">🌱</div>
+                <h3 class="principle-title">Принцип Личного Суверенитета</h3>
+                <p class="principle-description">Человек — хозяин своих данных, своей идентичности и своего выбора. Система должна увеличивать степень свободы и контроля человека над своей жизнью.</p>
+                <ul class="principle-features">
+                    <li>Анонимность по умолчанию для повседневных операций</li>
+                    <li>Контроль над персональными данными</li>
+                    <li>Свобода выбора способов использования потенциала</li>
+                    <li>Защита от тотального наблюдения и контроля</li>
+                </ul>
+            </div>
+
+            <div class="principle-card">
+                <div class="principle-icon">⚡</div>
+                <h3 class="principle-title">Принцип Антихрупкости</h3>
+                <p class="principle-description">Система должна становиться прочнее от кризисов, а не ломаться под ними. Любая попытка атаки или манипуляции должна вести к укреплению, а не к ужесточению контроля.</p>
+                <ul class="principle-features">
+                    <li>Децентрализованная архитектура без единых точек отказа</li>
+                    <li>Стимулирование легальной экономики вместо борьбы с теневой</li>
+                    <li>Эволюционный дизайн, адаптирующийся к вызовам</li>
+                    <li>Механизмы самоисцеления и восстановления</li>
+                </ul>
+            </div>
+
+            <div class="principle-card">
+                <div class="principle-icon">🔗</div>
+                <h3 class="principle-title">Принцип Технологической Нейтральности</h3>
+                <p class="principle-description">Право на экономический доступ не должно зависеть от владения конкретной технологией или наличия технических навыков.</p>
+                <ul class="principle-features">
+                    <li>Множественные каналы доступа (SMS, карты, биометрия)</li>
+                    <li>Офлайн-режим для работы в условиях сбоев инфраструктуры</li>
+                    <li>Открытые API для создания различных интерфейсов</li>
+                    <li>Защита цифровых прав уязвимых групп населения</li>
+                </ul>
+            </div>
+
+            <div class="principle-card">
+                <div class="principle-icon">💡</div>
+                <h3 class="principle-title">Принцип Ценности Развития</h3>
+                <p class="principle-description">Ценность создается через реализацию человеческого потенциала, а не через спекуляцию или rent-seeking. Система поощряет инвестиции в образование, здоровье и инновации.</p>
+                <ul class="principle-features">
+                    <li>Вознаграждение за полезную деятельность</li>
+                    <li>Механизмы краудфандинга общественно значимых проектов</li>
+                    <li>Налоговые льготы для социальных инвестиций</li>
+                    <li>Связывание эмиссии с созданием реальных активов</li>
+                </ul>
+            </div>
+
+            <div class="principle-card">
+                <div class="principle-icon">🌍</div>
+                <h3 class="principle-title">Принцип Открытой Ценности</h3>
+                <p class="principle-description">Ценность создается сообществом и распределяется прозрачно. Алгоритмы и правила системы открыты для аудита, а данные о мелких транзакциях защищены.</p>
+                <ul class="principle-features">
+                    <li>Прозрачность алгоритмов при конфиденциальности данных</li>
+                    <li>Открытый код и возможность независимой верификации</li>
+                    <li>Децентрализованное управление через DAO</li>
+                    <li>Защита от цензуры и произвольных ограничений</li>
+                </ul>
+            </div>
+
+            <div class="principle-card">
+                <div class="principle-icon">⚖️</div>
+                <h3 class="principle-title">Принцип Добровольного Преимущества</h3>
+                <p class="principle-description">Система доказывает свою ценность на практике, а не навязывается указом. Переход происходит добровольно, потому что это выгодно, удобно и открывает новые возможности.</p>
+                <ul class="principle-features">
+                    <li>Поэтапное внедрение через пилотные проекты</li>
+                    <li>Создание "островков будущего" с очевидными преимуществами</li>
+                    <li>Стимулирование, а не принуждение к участию</li>
+                    <li>Обратная совместимость с существующими системами</li>
+                </ul>
+            </div>
+        </div>
+
+        <section class="manifesto-section">
+            <h2 class="manifesto-title">Техническая реализация</h2>
+            <div class="manifesto-content">
+                <p>DPPN строится на многоуровневой архитектуре, сочетающей надежность базового блокчейн-слоя с эффективностью специализированных сайдчейнов для различных типов деятельности (образование, здравоохранение, экология).</p>
+                <p>Используются технологии нулевого разглашения (ZK-proofs) для обеспечения конфиденциальности, смарт-контракты для автоматизации распределения ресурсов, и механизмы децентрализованного управления для обеспечения устойчивого развития системы.</p>
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <p>DPPN — Децентрализованная Сеть Личного Потенциала | Принципы системы нового поколения</p>
+        <p>© 2024 DPPN Community. Открытый манифест — распространение приветствуется.</p>
+    </footer>
+
+    <script>
+        // Анимация появления карточек при прокрутке
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Применяем анимацию к карточкам
+        document.querySelectorAll('.principle-card').forEach((card, index) => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            card.style.transitionDelay = `${index * 0.1}s`;
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
